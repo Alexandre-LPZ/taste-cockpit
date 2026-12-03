@@ -1,11 +1,11 @@
 ---
 name: taste-brief
 description: >-
-  Doctrine « anti-slop » de tasteskill 2.5 (Leonxlnx, MIT), partie savoir uniquement, sans
-  script : règles de maison, plan de page par type de commerce, liste des « jamais ». Utiliser en
-  Cowork/chat pour rédiger un brief de site vitrine, relire une maquette ou une page, ou juger si
-  une page a l'air « faite par une IA ». L'exécution (construction, vérification navigateur) se
-  fait dans Claude Code avec le skill taste-cockpit.
+  Doctrine « anti-slop » de tasteskill 2.5 (Leonxlnx, MIT), partie savoir uniquement, sans script :
+  règles de maison, plan de page par type de commerce, réglages par défaut (couleur 60-30-10,
+  animations), liste des « jamais ». Utiliser en Cowork/chat pour rédiger un brief de site vitrine,
+  relire une maquette ou une page, ou juger si une page a l'air « faite par une IA ». L'exécution
+  (construction, vérification navigateur) se fait dans Claude Code avec le skill taste-cockpit.
 ---
 
 # taste-brief — la doctrine, sans l'outillage
@@ -117,6 +117,32 @@ The full plans, deal lists and section order: `references/sections.md`.
   poster, a play control only when there is a page or file to play, three to five stand-in
   photographs of the world, a CAD frame), named in a comment for the client's file, never empty
   (`sections-library.md`, client-slots).
+
+## 5 bis. Réglages par défaut (revue du 03/12/2026)
+
+Valeurs de départ pour une maquette ou une relecture. On s'en écarte seulement en le disant.
+
+- **Couleur, 60-30-10.** 60 % le fond (blanc, ou presque noir pour un rendu tech) ; 30 % une
+  simple nuance du fond, pour les cadres et la profondeur ; 10 % la couleur d'action, réservée à
+  ce que le visiteur doit toucher (le bouton principal, les liens). Les autres couleurs de la
+  charte servent au texte et aux cadres, jamais à l'action. **Test des yeux plissés** : devant la
+  page floutée, une seule chose doit ressortir ; si deux ressortent, la couleur d'action est
+  répandue trop loin.
+- **Animations.** Entrées en ease-out, 150 à 250 ms ; sorties environ 20 % plus courtes que les
+  entrées ; lignes d'une liste décalées de 30 ms chacune ; bouton réduit à 0,97 à l'appui ;
+  un panneau ou une fenêtre part à l'échelle 0,95 depuis l'élément qui l'ouvre, jamais depuis
+  le centre. Pas d'effet ressort pour une transition ordinaire. Sur une landing page, trois
+  animations bien faites (bouton, apparition des sections, message du formulaire) valent mieux
+  que quinze.
+- **Son.** Aucun son sur un site vitrine qu'on lit une fois (immobilier, services, conseil) : le
+  navigateur ne peut jouer un son qu'après un premier geste, et le gadget abîme la confiance.
+  Réservé aux produits qu'on utilise tous les jours et aux publics tech ; alors coupé par
+  défaut, avec un interrupteur, et la licence de chaque son vérifiée avant usage commercial.
+- **Mesure.** Si Google Analytics, un pixel publicitaire ou tout autre traceur est prévu, le
+  bandeau de consentement fait partie de la maquette (accepter et refuser aussi simples l'un que
+  l'autre, rien ne se charge avant la réponse) et le site fonctionne entièrement en cas de refus.
+  Le suivi UTM dans l'adresse et le comptage des formulaires envoyés côté serveur ne demandent
+  pas de consentement : c'est la mesure qui compte.
 
 ## 6. Never
 
